@@ -7,7 +7,7 @@ Simple cross platform application to display ( Air Quality, CARBON MONOXIDE, ...
 
 # hardware Setup
 
-in this project i'm using DHT11 simple with resistor,  servo motor
+
 
 ## Wire
 
