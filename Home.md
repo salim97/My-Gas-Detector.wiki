@@ -24,6 +24,10 @@ in this project i'm using DHT11 simple with resistor,  servo motor
 | 3V3  | 3V3     |
 | X    | A0      |
 
+![](https://github.com/salim97/My-Gas-Detector/blob/master/ESP8266%20MQ-9%20MQ-135%20DHT11/Schematic_My-Gas-Detector_Sheet-1_20180720122207.png)
+
+See also: https://easyeda.com/benabadji.mohammed.salim/My-Gas-Detector
+
 
 # Software Setup
 you need Qt you can download it from official site
